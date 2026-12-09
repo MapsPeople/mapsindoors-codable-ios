@@ -3,8 +3,8 @@
 
 import PackageDescription
 
-let mapsindoorsVersion = Version("4.26.0")
-let checksum = "c41fec3fb88abcc79f4c92b119feff3052f4ab940cb5346c0ca0af30db748b8a"
+let mapsindoorsVersion = Version("4.26.1")
+let checksum = "80c778b95697685e4bb292df38ca1d213785d049f20f16021c2633e20a8ca72b"
 
 let package = Package(
     name: "MapsIndoorsCodable",
